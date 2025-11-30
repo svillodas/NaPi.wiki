@@ -1,5 +1,3 @@
-### Grupo 3 UDC
-
 Membros:
 * CEO: Sergio Villodas Zapata 
 * Pelayo López Tomé
