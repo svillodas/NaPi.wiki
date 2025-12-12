@@ -1,4 +1,4 @@
-## Diseño Fritzing del nodo alarma
+``## Diseño Fritzing del nodo alarma
 ## Diseño Fritzing del nodo monitor
 
 ## Esquemático del nodo alarma
@@ -13,8 +13,7 @@
 ![Multimedia (18)](https://github.com/user-attachments/assets/e24cde62-bcbd-4e87-bbea-a3969bdf2819)
 
 ## Flow para la activación manual del nodo de alarma
-
-[
+`[
     {
         "id": "c389bddfe0943252",
         "type": "tab",
@@ -159,4 +158,4 @@
         "userProps": "",
         "sessionExpiry": ""
     }
-]
+]`
