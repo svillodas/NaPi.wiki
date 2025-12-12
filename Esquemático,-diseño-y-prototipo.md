@@ -1,4 +1,4 @@
-``## Diseño Fritzing del nodo alarma
+## Diseño Fritzing del nodo alarma
 ## Diseño Fritzing del nodo monitor
 
 ## Esquemático del nodo alarma
