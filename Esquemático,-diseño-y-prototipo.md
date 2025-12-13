@@ -1,10 +1,13 @@
 ## Diseño Fritzing del nodo alarma
+![Diseño nodo alarma](https://github.com/user-attachments/assets/1d1c01d0-ab2d-4c74-bd0a-ae858221ac3d)
 ## Diseño Fritzing del nodo monitor
 
 ## Esquemático del nodo alarma
+![Esquema nodo alarma](https://github.com/user-attachments/assets/95757441-a978-409c-8b42-fcd235b10727)
 ## Esquemático del nodo monitor
 
 ## PCB nodo alarma
+![PCB nodo alarma](https://github.com/user-attachments/assets/f93a8bc8-8ed5-4ca1-be1c-9111225bb447)
 ## PCB nodo monitor
 
 ## Prototipo nodo alarma
