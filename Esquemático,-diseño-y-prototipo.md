@@ -18,7 +18,13 @@
 
 ## Flow para la activación manual del nodo de alarma
 
-[Archivo.](https://github.com/svillodas/NaPi/blob/main/cloud.json)
-<img width="815" height="598" alt="Captura de pantalla 2025-12-16 a las 15 23 28" src="https://github.com/user-attachments/assets/90cb9137-bc93-419d-95b3-85364226f224" />
+[Archivo](https://github.com/svillodas/NaPi/blob/main/cloud.json)
+
+### Nodos
 <img width="469" height="598" alt="Captura de pantalla 2025-12-16 a las 15 23 22" src="https://github.com/user-attachments/assets/fcd8b066-559e-469f-b276-53041e231dd7" />
+
+### Debug
+<img width="815" height="598" alt="Captura de pantalla 2025-12-16 a las 15 23 28" src="https://github.com/user-attachments/assets/90cb9137-bc93-419d-95b3-85364226f224" />
+
+
      
