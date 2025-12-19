@@ -8,3 +8,4 @@
 
 
 ## Flow del NodeRed de Cloudlet
+[Archivo](https://github.com/svillodas/NaPi/blob/main/cloudlet.json)
