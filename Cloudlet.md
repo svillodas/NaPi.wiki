@@ -1,5 +1,5 @@
 ## NodeRed del Cloudlet 
-<img width="930" height="543" alt="Captura de pantalla 2025-12-19 a las 17 15 19" src="https://github.com/user-attachments/assets/c8ac93d6-0448-4141-8b0e-aa5c2d0481c6" />
+<img width="1190" height="796" alt="Captura de pantalla 2025-12-19 a las 17 17 08" src="https://github.com/user-attachments/assets/846c1caf-2b3d-450f-a41f-94340bee3bcf" />
 
 ## Dashboard de control del Cloudlet
 
