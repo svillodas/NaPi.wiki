@@ -4,6 +4,7 @@
 
 ## Dashboard de control del Cloudlet
 
-<img width="1282" height="742" alt="Captura de pantalla 2025-12-19 a las 17 34 30" src="https://github.com/user-attachments/assets/def38443-efda-4b20-acce-f6550fdef301" />
+<img width="1244" height="609" alt="Captura de pantalla 2025-12-19 a las 17 35 44" src="https://github.com/user-attachments/assets/5fe5f8b2-53b2-43c8-8a57-8f0e5da60f36" />
+
 
 ## Flow del NodeRed de Cloudlet
