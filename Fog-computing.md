@@ -11,5 +11,5 @@ Hemos instalado la imagen docker de NodeRed tal y como documentamos en la wiki [
 <img width="1024" height="699" alt="Captura de pantalla 2026-01-09 a las 18 27 38" src="https://github.com/user-attachments/assets/f440f6ca-1b0b-4b43-902b-34350bbb0692" />
 
 
-## Flow del NodeRed de Cloudlet
+## Flow del NodeRed del dispositivo Fog
 [Archivo](https://github.com/svillodas/NaPi/blob/main/fog.json)
