@@ -1,7 +1,8 @@
+# Instalación
 
+Hemos instalado la imagen docker de NodeRed tal y como documentamos en la wiki [utils](https://github.com/svillodas/NaPi/wiki/utils). El flow que utilizamos en nuestro caso es similar al de cloudlet, el cual ...
 ## NodeRed del dispositivo Fog (Raspberry) 
 
-Hemos instalado la imagen docker de NodeRed tal y como documentamos en la [wiki utils](https://github.com/svillodas/NaPi/wiki/utils) El flow que utilizamos en nuestro caso es similar al de cloudlet, el cual ...
 
 <img width="1190" height="796" alt="Captura de pantalla 2025-12-19 a las 17 17 08" src="https://github.com/user-attachments/assets/846c1caf-2b3d-450f-a41f-94340bee3bcf" />
 
