@@ -19,3 +19,5 @@ Hemos instalado la imagen docker de NodeRed tal y como documentamos en la wiki [
 Para garantizar la redundancia, los dispositivos establecen una conexión prioritaria con el nodo Fog. En caso de fallo o pérdida de conexión, el sistema realiza una conmutación automática (failover) hacia el Cloudlet.
 
 Ambas capas se mantienen sincronizadas para asegurar la integridad de la comunicación: los mensajes pueden transitar por cualquiera de los dos canales activos, garantizando así la entrega de información a los dispositivos y asegurando una alta disponibilidad. Finalmente, tanto el Cloudlet como el nodo Fog replican sus datos hacia el Cloud central para asegurar la persistencia y el histórico de la información.
+
+<img width="577" height="438" alt="Captura de pantalla 2026-01-17 a las 12 16 06" src="https://github.com/user-attachments/assets/37d1bb54-53e8-4c62-9abc-c52f54d5a017" />
