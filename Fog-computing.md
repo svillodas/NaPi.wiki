@@ -1,6 +1,6 @@
 # Instalación
 
-Hemos instalado la imagen docker de NodeRed tal y como documentamos en la wiki [utils](https://github.com/svillodas/NaPi/wiki/utils). El flow que utilizamos en nuestro caso es similar al de cloudlet, pero en este caso se utiliza el broker del dispositivo fog siempre que sea posible para reducir la latencia de respuesta. Por seguridad y redundancia remitimos la información al cloud de manera que respetamos la integridad transaccional.
+Hemos instalado la imagen docker de NodeRed tal y como documentamos en la wiki [utils](https://github.com/svillodas/NaPi/wiki/utils). El flow que utilizamos en nuestro caso es similar al de cloudlet, pero en este caso se utiliza el broker del dispositivo fog siempre que sea posible para reducir la latencia de respuesta. 
 ## NodeRed del dispositivo Fog (Raspberry) 
 
 <img width="1024" height="765" alt="Captura de pantalla 2026-01-09 a las 19 30 22" src="https://github.com/user-attachments/assets/2cb9da47-c01c-4ecb-ba77-e7de2917a58a" />
@@ -13,3 +13,9 @@ Hemos instalado la imagen docker de NodeRed tal y como documentamos en la wiki [
 
 ## Flow del NodeRed del dispositivo Fog
 [Archivo](https://github.com/svillodas/NaPi/blob/main/fog.json)
+
+## Estrategia de reconexión
+
+Para garantizar la redundancia, los dispositivos establecen una conexión prioritaria con el nodo Fog. En caso de fallo o pérdida de conexión, el sistema realiza una conmutación automática (failover) hacia el Cloudlet.
+
+Ambas capas se mantienen sincronizadas para asegurar la integridad de la comunicación: los mensajes pueden transitar por cualquiera de los dos canales activos, garantizando así la entrega de información a los dispositivos y asegurando una alta disponibilidad. Finalmente, tanto el Cloudlet como el nodo Fog replican sus datos hacia el Cloud central para asegurar la persistencia y el histórico de la información.
